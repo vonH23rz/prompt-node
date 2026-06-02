@@ -1,0 +1,9 @@
+services:
+  prompt-node:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: prompt-node
+    ports:
+      - "7580:80"
+    restart: unless-stopped

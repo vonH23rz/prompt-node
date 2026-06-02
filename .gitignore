@@ -1,0 +1,19 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local/runtime files
+*.log
+*.tmp
+.env
+
+# Node/build files, in case future versions add tooling
+node_modules/
+dist/
+build/
+
+# Python cache, in case local helper scripts are added
+__pycache__/
+*.pyc
